@@ -1,57 +1,51 @@
 [
-    {
-        "name": "B0FMFP4C5D",
-        "quantity_for_fba": "15",
-        "fnsku": "X002OLGTZB",
-        "fnsku_name": "Miss Astute Sunburst N...andhan Gift for Sister New",
-        "mrp" : "1035 (inclusive of all taxes)"
-    },
-    {
-        "name": "B0FYG7B17C",
-        "quantity_for_fba": "12",
-        "fnsku": "X002OLDQDT",
-        "fnsku_name": "MISS ASTUTE Crimson G...ster | Gold, Red, Pink New",
-        "mrp" : "1320 (inclusive of all taxes)"
-
-     } ,
-    {
-        "name": "B0FK5HL6P8",
-        "quantity_for_fba": "30",
-        "fnsku": "X002OLDQMP",
-        "fnsku_name": "MISS ASTUTE Everyday 1...djustable Jewelry Gift New",
-        "mrp" : "MRP 748 (Inclusive of all taxes)"
-
-    },
-    {
-        "name": "B0F5SHBPTB",
-        "quantity_for_fba": "8",
-        "fnsku": "X002CK2ZCF",
-        "fnsku_name": "MISS ASTUTE Evil Eye B...andhan Gift for Sister New",
-        "mrp" : "MRP 564 (Inclusive of all taxes) "
-
-    },
-     {
-        "name": "B0FPRFQ86Y",
-        "quantity_for_fba": "15",
-        "fnsku": "X002OLH5FJ",
-        "fnsku_name": "MISS ASTUTE Handcraft...Gift for Women, Girls New",
-        "mrp" : "MRP 630 (Inclusive of all taxes)"
-
-    },
-     {
-        "name": "B0FQ38152G",
-        "quantity_for_fba": "12",
-        "fnsku": "X002OLGO0V",
-        "fnsku_name": "MISS ASTUTE Gold Plated...r Sister (Size: 2.4-2.6) New",
-        "mrp" : "MRP 1350 (Inclusive of all taxes)"
-
-    },
-     {
-        "name": "B0FRG626FK",
-        "quantity_for_fba": "20",
-        "fnsku": "X002OLMH11",
-        "fnsku_name": "MISS ASTUTE Crystal H...andhan Gift for Sister New",
-        "mrp" : "MRP 855 (Inclusive of all taxes)"
-
-    }
+  {
+    "name": "B0HL68717T",
+    "quantity_for_fba": "20",
+    "fnsku": "",
+    "fnsku_name": "",
+    "mrp": ""
+  },
+  {
+    "name": "B0HL93BSH9",
+    "quantity_for_fba": "20",
+    "fnsku": "",
+    "fnsku_name": "",
+    "mrp": ""
+  },
+  {
+    "name": "B0HL3X9S2L",
+    "quantity_for_fba": "20",
+    "fnsku": "",
+    "fnsku_name": "",
+    "mrp": ""
+  },
+  {
+    "name": "B0FYG7B17C",
+    "quantity_for_fba": "30",
+    "fnsku": "",
+    "fnsku_name": "",
+    "mrp": ""
+  },
+  {
+    "name": "B0GXSQZFKB",
+    "quantity_for_fba": "20",
+    "fnsku": "",
+    "fnsku_name": "",
+    "mrp": ""
+  },
+  {
+    "name": "B0HG1VVQTM",
+    "quantity_for_fba": "20",
+    "fnsku": "",
+    "fnsku_name": "",
+    "mrp": ""
+  },
+  {
+    "name": "B0FMFP4C5D",
+    "quantity_for_fba": "5",
+    "fnsku": "",
+    "fnsku_name": "",
+    "mrp": "1035"
+  }
 ]
