@@ -97,12 +97,9 @@
                 data.forEach(product => {
                     const item = document.createElement("div");
                     item.className = "product";
-
                     const img = document.createElement("img");
-
                     img.src = "../images/" + product.asin1 + ".jpg";
                     img.alt = product.asin1;
-
                     // Remove product if image doesn't exist
                     img.onerror = function () {
                         item.remove();
@@ -114,22 +111,16 @@
                     item.appendChild(ASIN);
 
                     const seller_sku = document.createElement("p");
-                    seller_sku.textContent = "seller-sku : " + product.seller-sku;
+                    seller_sku.textContent = "seller-sku : " + product["seller-sku"];
                     item.appendChild(seller_sku);
 
                     const quantity = document.createElement("p");
                     quantity.textContent = "quantity : " + product.quantity;
                     item.appendChild(quantity);
 
-                    // const fnsku_name = document.createElement("p");
-                    // fnsku_name.textContent = "fnsku_name : " + product.fnsku_name;
-                    // item.appendChild(fnsku_name);
-
                     const mrp = document.createElement("p");
-                    mrp.textContent = "MRP : " + product.maximum-retail-price;
-                    item.appendChild(mrp);
-
-                   
+                    mrp.textContent = "MRP : " + product["maximum-retail-price"];
+                    item.appendChild(mrp);            
 
                     const link = document.createElement("a");
                     link.textContent = "buy";
